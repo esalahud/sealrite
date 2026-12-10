@@ -22,7 +22,7 @@ Security and compliance claims are only as good as the evidence behind them. Too
 
 | Milestone | State |
 |---|---|
-| Foundations and release gate | Planned |
+| Foundations and release gate | Done (v0.0) |
 | Infrastructure (Terraform + EKS) | Planned |
 | Service + Helm | Planned |
 | Secure delivery pipeline | Planned |
