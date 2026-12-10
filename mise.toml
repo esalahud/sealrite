@@ -1,0 +1,4 @@
+[tools]
+helm = "4.3.3"
+kubectl = "1.37.4"
+terraform = "1.17.3"

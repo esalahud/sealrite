@@ -1,0 +1,18 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+# Kubernetes / local
+kubeconfig*
+.env
+.env.*
+# Build
+dist/
+__pycache__/
+*.zip
